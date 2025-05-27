@@ -1,0 +1,16 @@
+{
+  "name": "cpu-temp",
+  "version": "1.0.0",
+  "description": "Simple service to report current CPU temperature",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "author": "ihor.malinovskiy@gmail.com",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2",
+    "systeminformation": "^5.27.1"
+  }
+}
